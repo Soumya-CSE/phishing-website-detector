@@ -186,5 +186,3 @@ If you find this project interesting or useful, consider giving the repository a
 
 *Built with Python, Streamlit, and a passion for smart home technology.*
 
----
-
